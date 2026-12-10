@@ -4,7 +4,7 @@ Revisa 2 veces al día el catálogo de seminuevos de
 [Movistar](https://catalogo.movistar.cl/tienda/outlet/celulares-reacondicionados)
 buscando **cualquier modelo de iPhone excepto el iPhone Air y la serie 18 en
 adelante** (incluye la serie X y variantes e/Plus/Pro/Pro Max de cualquier
-generación admitida) con 128GB o más y precio máximo de **$700.000 CLP**
+generación admitida) con 128GB o más y precio máximo de **$900.000 CLP**
 (cualquier modelo que supere ese tope se ignora por completo), y avisa por
 Telegram cuando:
 
