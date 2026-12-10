@@ -19,7 +19,7 @@ STORAGE_RE = re.compile(r"(\d{2,4})\s*GB", re.IGNORECASE)
 PRICE_RE = re.compile(r"[\d.]+")
 
 MIN_STORAGE_GB = 128
-MAX_PRICE_CLP = 700_000
+MAX_PRICE_CLP = 900_000
 
 
 def is_desired_iphone(name):
