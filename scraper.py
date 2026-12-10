@@ -11,8 +11,10 @@ HEADERS = {
     "Accept-Language": "es-CL,es;q=0.9",
 }
 
-# Modelos de interés: iPhone 14 o 15 (incluye Pro, Pro Max, Plus).
-MODEL_RE = re.compile(r"iPhone\s+(14|15)\b", re.IGNORECASE)
+# Modelos de interés: todos los iPhone (incluye la serie X, Pro/Pro Max/Plus/e
+# de cualquier generación), excepto el iPhone Air y la serie 18 en adelante.
+MODEL_RE = re.compile(r"iPhone\s+(?:(\d{1,2})e?|(X[SR]?(?:\s*Max)?))\b", re.IGNORECASE)
+MAX_MODEL_GEN = 17
 STORAGE_RE = re.compile(r"(\d{2,4})\s*GB", re.IGNORECASE)
 PRICE_RE = re.compile(r"[\d.]+")
 
@@ -23,6 +25,10 @@ MAX_PRICE_CLP = 700_000
 def is_desired_iphone(name):
     match = MODEL_RE.search(name)
     if not match:
+        return False
+
+    numeric_gen = match.group(1)
+    if numeric_gen and int(numeric_gen) > MAX_MODEL_GEN:
         return False
 
     storage_match = STORAGE_RE.search(name)
