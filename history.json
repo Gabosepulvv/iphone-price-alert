@@ -549,5 +549,18 @@
         "price": 789990
       }
     ]
+  },
+  "https://catalogo.movistar.cl/tienda/apple-iphone-16-pro-128-gb-titanio-del-desierto-mas-lamina-seminuevo": {
+    "name": "Apple iPhone 16 Pro 128GB Titanio Del Desierto + Lámina (Seminuevo)",
+    "first_seen": "2026-12-15T10:25:55.928495+00:00",
+    "last_seen": "2026-12-15T10:25:55.928495+00:00",
+    "min_price": 729990,
+    "last_price": 729990,
+    "history": [
+      {
+        "date": "2026-12-15T10:25:55.928495+00:00",
+        "price": 729990
+      }
+    ]
   }
 }
