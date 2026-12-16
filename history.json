@@ -495,7 +495,7 @@
   "https://catalogo.movistar.cl/tienda/apple-iphone-16-pro-128-gb-titanio-negro-mas-lamina-seminuevo": {
     "name": "Apple iPhone 16 Pro 128GB Titanio Negro + Lámina (Seminuevo)",
     "first_seen": "2026-12-10T03:50:03.043228+00:00",
-    "last_seen": "2026-12-14T04:02:45.549505+00:00",
+    "last_seen": "2026-12-16T06:12:44.719266+00:00",
     "min_price": 729990,
     "last_price": 729990,
     "history": [
@@ -518,13 +518,17 @@
       {
         "date": "2026-12-14T04:02:45.549505+00:00",
         "price": 729990
+      },
+      {
+        "date": "2026-12-16T06:12:44.719266+00:00",
+        "price": 729990
       }
     ]
   },
   "https://catalogo.movistar.cl/tienda/apple-iphone-16-pro-256-gb-titanio-negro-mas-lamina-seminuevo": {
     "name": "Apple iPhone 16 Pro 256GB Titanio Negro + Lámina (Seminuevo)",
     "first_seen": "2026-12-10T03:50:03.043228+00:00",
-    "last_seen": "2026-12-14T04:02:45.549505+00:00",
+    "last_seen": "2026-12-16T06:12:44.719266+00:00",
     "min_price": 789990,
     "last_price": 789990,
     "history": [
@@ -547,6 +551,10 @@
       {
         "date": "2026-12-14T04:02:45.549505+00:00",
         "price": 789990
+      },
+      {
+        "date": "2026-12-16T06:12:44.719266+00:00",
+        "price": 789990
       }
     ]
   },
@@ -560,6 +568,32 @@
       {
         "date": "2026-12-15T10:25:55.928495+00:00",
         "price": 729990
+      }
+    ]
+  },
+  "https://catalogo.movistar.cl/tienda/apple-iphone-17-256gb-salvia-mas-lamina-seminuevo": {
+    "name": "Apple iPhone 17 256GB Salvia + Lámina (Seminuevo)",
+    "first_seen": "2026-12-16T06:12:44.719266+00:00",
+    "last_seen": "2026-12-16T06:12:44.719266+00:00",
+    "min_price": 699990,
+    "last_price": 699990,
+    "history": [
+      {
+        "date": "2026-12-16T06:12:44.719266+00:00",
+        "price": 699990
+      }
+    ]
+  },
+  "https://catalogo.movistar.cl/tienda/apple-iphone-16e-128gb-negro-mas-lamina-seminuevo": {
+    "name": "Apple iPhone 16e 128GB Negro + Lámina (Seminuevo)",
+    "first_seen": "2026-12-16T06:12:44.719266+00:00",
+    "last_seen": "2026-12-16T06:12:44.719266+00:00",
+    "min_price": 449990,
+    "last_price": 449990,
+    "history": [
+      {
+        "date": "2026-12-16T06:12:44.719266+00:00",
+        "price": 449990
       }
     ]
   }
