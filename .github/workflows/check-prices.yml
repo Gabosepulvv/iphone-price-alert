@@ -2,7 +2,8 @@ name: check-prices
 
 on:
   schedule:
-    - cron: "0 13,23 * * *" # 13:00 y 23:00 UTC ≈ 10:00/20:00 hora de Chile en horario de verano
+    - cron: "0 */4 * * *" # cada 4 horas (6 veces al día): revisión de precios
+    - cron: "0 23 * * *"  # 23:00 UTC ≈ 20:00 hora de Chile en horario de verano: tabla de historial
   workflow_dispatch: {}
 
 permissions:
@@ -29,6 +30,13 @@ jobs:
 
       - name: Generate price history report
         run: python report.py
+
+      - name: Enviar tabla de historial de precios
+        if: github.event.schedule == '0 23 * * *' || github.event_name == 'workflow_dispatch'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python price_table.py
 
       - name: Commit updated history
         run: |

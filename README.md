@@ -1,6 +1,6 @@
 # Alerta de precios iPhone reacondicionado (Movistar Chile)
 
-Revisa 2 veces al día el catálogo de seminuevos de
+Revisa cada 4 horas (6 veces al día) el catálogo de seminuevos de
 [Movistar](https://catalogo.movistar.cl/tienda/outlet/celulares-reacondicionados)
 buscando **cualquier modelo de iPhone excepto el iPhone Air y la serie 18 en
 adelante** (incluye la serie X y variantes e/Plus/Pro/Pro Max de cualquier
@@ -65,9 +65,13 @@ En el repo: **Settings → Secrets and variables → Actions → New repository 
 ## 5. Listo
 
 El workflow en `.github/workflows/check-prices.yml` corre automáticamente
-2 veces al día (13:00 y 23:00 UTC ≈ 10:00/20:00 hora de Chile en horario de
-verano). También puedes dispararlo manualmente desde la pestaña
-**Actions → check-prices → Run workflow** para probarlo sin esperar.
+cada 4 horas (0, 4, 8, 12, 16, 20 UTC). Además, una vez al día (23:00 UTC ≈
+20:00 hora de Chile en horario de verano) también envía por Telegram una
+**tabla con el historial de precios** de todos los productos seguidos
+(precio actual y mínimo histórico de cada uno). También puedes disparar el
+workflow manualmente desde la pestaña **Actions → check-prices → Run
+workflow** para probarlo sin esperar (esa corrida manual también envía la
+tabla).
 
 ## 6. Reporte visual (GitHub Pages)
 
@@ -92,5 +96,16 @@ cambios reales.
 
 - Modelos, GB mínimos y precio tope: `scraper.py`, variables `MODEL_RE`,
   `MAX_MODEL_GEN`, `MIN_STORAGE_GB` y `MAX_PRICE_CLP`.
-- Frecuencia de revisión: `.github/workflows/check-prices.yml`, línea `cron`.
+- Frecuencia de revisión: `.github/workflows/check-prices.yml`, líneas `cron`.
+
+### Limitación conocida: stock
+
+El catálogo de Movistar **no indica stock real** en la grilla de productos:
+un producto agotado se sigue mostrando con precio y descuento normal. El
+stock real solo se puede consultar vía una API interna protegida con
+reCAPTCHA en la ficha del producto, así que no es posible verificarlo de
+forma automática sin saltarse esa protección (algo que este bot no hace).
+Por eso el bot puede avisar de un producto que, al momento de entrar a
+comprarlo, ya esté sin stock. La mitigación elegida fue aumentar la
+frecuencia de revisión (cada 4 horas) para reducir la ventana de espera.
 
