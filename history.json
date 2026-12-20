@@ -510,7 +510,7 @@
   "https://catalogo.movistar.cl/tienda/apple-iphone-16-pro-max-256-gb-titanio-del-desierto-mas-lamina-seminuevo": {
     "name": "Apple iPhone 16 Pro Max 256GB Titanio Del Desierto + Lámina (Seminuevo)",
     "first_seen": "2026-12-10T03:50:03.043228+00:00",
-    "last_seen": "2026-12-19T17:24:17.056627+00:00",
+    "last_seen": "2026-12-20T01:33:11.300005+00:00",
     "min_price": 829990,
     "last_price": 829990,
     "history": [
@@ -541,13 +541,17 @@
       {
         "date": "2026-12-19T17:24:17.056627+00:00",
         "price": 829990
+      },
+      {
+        "date": "2026-12-20T01:33:11.300005+00:00",
+        "price": 829990
       }
     ]
   },
   "https://catalogo.movistar.cl/tienda/apple-iphone-16-pro-128-gb-titanio-negro-mas-lamina-seminuevo": {
     "name": "Apple iPhone 16 Pro 128GB Titanio Negro + Lámina (Seminuevo)",
     "first_seen": "2026-12-10T03:50:03.043228+00:00",
-    "last_seen": "2026-12-19T17:24:17.056627+00:00",
+    "last_seen": "2026-12-20T01:33:11.300005+00:00",
     "min_price": 729990,
     "last_price": 729990,
     "history": [
@@ -602,13 +606,17 @@
       {
         "date": "2026-12-19T17:24:17.056627+00:00",
         "price": 729990
+      },
+      {
+        "date": "2026-12-20T01:33:11.300005+00:00",
+        "price": 729990
       }
     ]
   },
   "https://catalogo.movistar.cl/tienda/apple-iphone-16-pro-256-gb-titanio-negro-mas-lamina-seminuevo": {
     "name": "Apple iPhone 16 Pro 256GB Titanio Negro + Lámina (Seminuevo)",
     "first_seen": "2026-12-10T03:50:03.043228+00:00",
-    "last_seen": "2026-12-19T17:24:17.056627+00:00",
+    "last_seen": "2026-12-20T01:33:11.300005+00:00",
     "min_price": 789990,
     "last_price": 789990,
     "history": [
@@ -662,6 +670,10 @@
       },
       {
         "date": "2026-12-19T17:24:17.056627+00:00",
+        "price": 789990
+      },
+      {
+        "date": "2026-12-20T01:33:11.300005+00:00",
         "price": 789990
       }
     ]
@@ -746,7 +758,7 @@
   "https://catalogo.movistar.cl/tienda/apple-iphone-13-128-gb-blanco-seminuevo": {
     "name": "Apple iPhone 13 128 GB Blanco + Lámina (Seminuevo)",
     "first_seen": "2026-12-18T01:51:37.614077+00:00",
-    "last_seen": "2026-12-19T17:24:17.056627+00:00",
+    "last_seen": "2026-12-20T01:33:11.300005+00:00",
     "min_price": 299990,
     "last_price": 299990,
     "history": [
@@ -764,6 +776,10 @@
       },
       {
         "date": "2026-12-19T17:24:17.056627+00:00",
+        "price": 299990
+      },
+      {
+        "date": "2026-12-20T01:33:11.300005+00:00",
         "price": 299990
       }
     ]
@@ -784,7 +800,7 @@
   "https://catalogo.movistar.cl/tienda/apple-iphone-17-256gb-negro-mas-lamina-seminuevo": {
     "name": "Apple iPhone 17 256GB Negro + Lámina (Seminuevo)",
     "first_seen": "2026-12-18T01:51:37.614077+00:00",
-    "last_seen": "2026-12-19T17:24:17.056627+00:00",
+    "last_seen": "2026-12-20T01:33:11.300005+00:00",
     "min_price": 699990,
     "last_price": 699990,
     "history": [
@@ -802,6 +818,10 @@
       },
       {
         "date": "2026-12-19T17:24:17.056627+00:00",
+        "price": 699990
+      },
+      {
+        "date": "2026-12-20T01:33:11.300005+00:00",
         "price": 699990
       }
     ]
