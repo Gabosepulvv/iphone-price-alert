@@ -1,6 +1,7 @@
 """Orquesta: scrapea Movistar, compara contra el historial y avisa por Telegram."""
 import json
 import os
+import re
 import sys
 from datetime import datetime, timezone
 
@@ -72,11 +73,25 @@ REASON_LABELS = {
     "oferta": "En oferta",
 }
 
+# Modelos destacados: iPhone 15 Pro Max y iPhone 17 (solo la versión base, sin
+# Pro/Pro Max/Plus/e) reciben un estilo distinto en la alerta de Telegram.
+IPHONE_15_PRO_MAX_RE = re.compile(r"iPhone\s+15\s+Pro\s+Max\b", re.IGNORECASE)
+IPHONE_17_BASE_RE = re.compile(r"iPhone\s+17\s+\d", re.IGNORECASE)
+
+
+def is_highlighted_model(name):
+    return bool(IPHONE_15_PRO_MAX_RE.search(name) or IPHONE_17_BASE_RE.search(name))
+
 
 def build_message(alerts):
     lines = ["<b>📱 Alerta iPhone reacondicionado</b>", ""]
     for product, reason in alerts:
-        lines.append(f"<b>[{product.get('source', '?')}] {product['name']}</b>")
+        name = product["name"]
+        if is_highlighted_model(name):
+            lines.append(f"<b>🌟 [{product.get('source', '?')}] {name} 🌟</b>")
+            lines.append("<i>¡Modelo destacado!</i>")
+        else:
+            lines.append(f"<b>[{product.get('source', '?')}] {name}</b>")
         lines.append(f"Motivo: {REASON_LABELS[reason]}")
         price_line = f"Precio: {format_clp(product['price'])}"
         if product.get("original_price"):
