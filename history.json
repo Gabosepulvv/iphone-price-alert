@@ -44,7 +44,7 @@
   "https://catalogo.movistar.cl/tienda/apple-iphone-15-128gb-negro-lamina-seminuevo": {
     "name": "Apple iPhone 15 128GB Negro + Lámina (Seminuevo)",
     "first_seen": "2026-11-05T20:25:07.241065+00:00",
-    "last_seen": "2026-12-25T02:53:53.994091+00:00",
+    "last_seen": "2026-12-25T11:25:23.612357+00:00",
     "min_price": 459990,
     "last_price": 459990,
     "history": [
@@ -187,6 +187,10 @@
       {
         "date": "2026-12-25T02:53:53.994091+00:00",
         "price": 459990
+      },
+      {
+        "date": "2026-12-25T11:25:23.612357+00:00",
+        "price": 459990
       }
     ]
   },
@@ -251,7 +255,7 @@
   "https://catalogo.movistar.cl/tienda/apple-iphone-16-128-gb-rosado-mas-lamina-seminuevo": {
     "name": "Apple iPhone 16 128GB Rosado + Lámina (Seminuevo)",
     "first_seen": "2026-11-12T18:41:03.561085+00:00",
-    "last_seen": "2026-12-25T02:53:53.994091+00:00",
+    "last_seen": "2026-12-25T11:25:23.612357+00:00",
     "min_price": 499990,
     "last_price": 499990,
     "history": [
@@ -357,6 +361,14 @@
       },
       {
         "date": "2026-12-25T02:53:53.994091+00:00",
+        "price": 499990
+      },
+      {
+        "date": "2026-12-25T11:25:23.612357+00:00",
+        "price": 499990
+      },
+      {
+        "date": "2026-12-25T11:25:23.612357+00:00",
         "price": 499990
       }
     ]
@@ -860,7 +872,7 @@
   "https://catalogo.movistar.cl/tienda/apple-iphone-16-pro-256-gb-titanio-negro-mas-lamina-seminuevo": {
     "name": "Apple iPhone 16 Pro 256GB Titanio Negro + Lámina (Seminuevo)",
     "first_seen": "2026-12-10T03:50:03.043228+00:00",
-    "last_seen": "2026-12-25T02:53:53.994091+00:00",
+    "last_seen": "2026-12-25T11:25:23.612357+00:00",
     "min_price": 789990,
     "last_price": 789990,
     "history": [
@@ -991,18 +1003,26 @@
       {
         "date": "2026-12-25T02:53:53.994091+00:00",
         "price": 789990
+      },
+      {
+        "date": "2026-12-25T11:25:23.612357+00:00",
+        "price": 789990
       }
     ]
   },
   "https://catalogo.movistar.cl/tienda/apple-iphone-16-pro-128-gb-titanio-del-desierto-mas-lamina-seminuevo": {
     "name": "Apple iPhone 16 Pro 128GB Titanio Del Desierto + Lámina (Seminuevo)",
     "first_seen": "2026-12-15T10:25:55.928495+00:00",
-    "last_seen": "2026-12-15T10:25:55.928495+00:00",
+    "last_seen": "2026-12-25T11:25:23.612357+00:00",
     "min_price": 729990,
     "last_price": 729990,
     "history": [
       {
         "date": "2026-12-15T10:25:55.928495+00:00",
+        "price": 729990
+      },
+      {
+        "date": "2026-12-25T11:25:23.612357+00:00",
         "price": 729990
       }
     ]
@@ -1065,7 +1085,7 @@
   "https://catalogo.movistar.cl/tienda/apple-iphone-16e-128gb-blanco-mas-lamina-seminuevo": {
     "name": "Apple iPhone 16e 128GB Blanco + Lámina (Seminuevo)",
     "first_seen": "2026-12-16T21:27:55.466178+00:00",
-    "last_seen": "2026-12-25T02:53:53.994091+00:00",
+    "last_seen": "2026-12-25T11:25:23.612357+00:00",
     "min_price": 449990,
     "last_price": 449990,
     "history": [
@@ -1120,13 +1140,17 @@
       {
         "date": "2026-12-25T02:53:53.994091+00:00",
         "price": 449990
+      },
+      {
+        "date": "2026-12-25T11:25:23.612357+00:00",
+        "price": 449990
       }
     ]
   },
   "https://catalogo.movistar.cl/tienda/apple-iphone-13-128-gb-blanco-seminuevo": {
     "name": "Apple iPhone 13 128 GB Blanco + Lámina (Seminuevo)",
     "first_seen": "2026-12-18T01:51:37.614077+00:00",
-    "last_seen": "2026-12-25T02:53:53.994091+00:00",
+    "last_seen": "2026-12-25T11:25:23.612357+00:00",
     "min_price": 299990,
     "last_price": 299990,
     "history": [
@@ -1221,13 +1245,17 @@
       {
         "date": "2026-12-25T02:53:53.994091+00:00",
         "price": 299990
+      },
+      {
+        "date": "2026-12-25T11:25:23.612357+00:00",
+        "price": 299990
       }
     ]
   },
   "https://catalogo.movistar.cl/tienda/apple-iphone-16-pro-max-256-gb-titanio-natural-mas-lamina-seminuevo": {
     "name": "Apple iPhone 16 Pro Max 256GB Titanio Natural + Lámina (Seminuevo)",
     "first_seen": "2026-12-18T01:51:37.614077+00:00",
-    "last_seen": "2026-12-25T02:53:53.994091+00:00",
+    "last_seen": "2026-12-25T11:25:23.612357+00:00",
     "min_price": 829990,
     "last_price": 829990,
     "history": [
@@ -1246,13 +1274,21 @@
       {
         "date": "2026-12-25T02:53:53.994091+00:00",
         "price": 829990
+      },
+      {
+        "date": "2026-12-25T11:25:23.612357+00:00",
+        "price": 829990
+      },
+      {
+        "date": "2026-12-25T11:25:23.612357+00:00",
+        "price": 829990
       }
     ]
   },
   "https://catalogo.movistar.cl/tienda/apple-iphone-17-256gb-negro-mas-lamina-seminuevo": {
     "name": "Apple iPhone 17 256GB Negro + Lámina (Seminuevo)",
     "first_seen": "2026-12-18T01:51:37.614077+00:00",
-    "last_seen": "2026-12-25T02:53:53.994091+00:00",
+    "last_seen": "2026-12-25T11:25:23.612357+00:00",
     "min_price": 699990,
     "last_price": 699990,
     "history": [
@@ -1335,6 +1371,10 @@
       {
         "date": "2026-12-25T02:53:53.994091+00:00",
         "price": 699990
+      },
+      {
+        "date": "2026-12-25T11:25:23.612357+00:00",
+        "price": 699990
       }
     ]
   },
@@ -1362,7 +1402,7 @@
   "https://catalogo.movistar.cl/tienda/apple-iphone-17-256gb-blanco-semi-nuevo": {
     "name": "iPhone 17 256GB Blanco + Lamina (Seminuevo)",
     "first_seen": "2026-12-22T19:00:05.488413+00:00",
-    "last_seen": "2026-12-25T02:53:53.994091+00:00",
+    "last_seen": "2026-12-25T11:25:23.612357+00:00",
     "min_price": 699990,
     "last_price": 699990,
     "history": [
@@ -1381,13 +1421,17 @@
       {
         "date": "2026-12-25T02:53:53.994091+00:00",
         "price": 699990
+      },
+      {
+        "date": "2026-12-25T11:25:23.612357+00:00",
+        "price": 699990
       }
     ]
   },
   "https://catalogo.movistar.cl/tienda/apple-iphone-16-plus-128-gb-rosado-mas-lamina-seminuevo": {
     "name": "Apple iPhone 16 Plus 128 GB Rosado + Lámina (Seminuevo)",
     "first_seen": "2026-12-23T18:52:56.473824+00:00",
-    "last_seen": "2026-12-25T02:53:53.994091+00:00",
+    "last_seen": "2026-12-25T11:25:23.612357+00:00",
     "min_price": 699990,
     "last_price": 699990,
     "history": [
@@ -1413,6 +1457,10 @@
       },
       {
         "date": "2026-12-25T02:53:53.994091+00:00",
+        "price": 699990
+      },
+      {
+        "date": "2026-12-25T11:25:23.612357+00:00",
         "price": 699990
       }
     ]
