@@ -1013,7 +1013,7 @@
   "https://catalogo.movistar.cl/tienda/apple-iphone-16-pro-128-gb-titanio-del-desierto-mas-lamina-seminuevo": {
     "name": "Apple iPhone 16 Pro 128GB Titanio Del Desierto + Lámina (Seminuevo)",
     "first_seen": "2026-12-15T10:25:55.928495+00:00",
-    "last_seen": "2026-12-25T11:25:23.612357+00:00",
+    "last_seen": "2026-12-25T18:34:47.165637+00:00",
     "min_price": 729990,
     "last_price": 729990,
     "history": [
@@ -1023,6 +1023,10 @@
       },
       {
         "date": "2026-12-25T11:25:23.612357+00:00",
+        "price": 729990
+      },
+      {
+        "date": "2026-12-25T18:34:47.165637+00:00",
         "price": 729990
       }
     ]
@@ -1085,7 +1089,7 @@
   "https://catalogo.movistar.cl/tienda/apple-iphone-16e-128gb-blanco-mas-lamina-seminuevo": {
     "name": "Apple iPhone 16e 128GB Blanco + Lámina (Seminuevo)",
     "first_seen": "2026-12-16T21:27:55.466178+00:00",
-    "last_seen": "2026-12-25T11:25:23.612357+00:00",
+    "last_seen": "2026-12-25T18:34:47.165637+00:00",
     "min_price": 449990,
     "last_price": 449990,
     "history": [
@@ -1143,6 +1147,10 @@
       },
       {
         "date": "2026-12-25T11:25:23.612357+00:00",
+        "price": 449990
+      },
+      {
+        "date": "2026-12-25T18:34:47.165637+00:00",
         "price": 449990
       }
     ]
@@ -1402,7 +1410,7 @@
   "https://catalogo.movistar.cl/tienda/apple-iphone-17-256gb-blanco-semi-nuevo": {
     "name": "iPhone 17 256GB Blanco + Lamina (Seminuevo)",
     "first_seen": "2026-12-22T19:00:05.488413+00:00",
-    "last_seen": "2026-12-25T11:25:23.612357+00:00",
+    "last_seen": "2026-12-25T18:34:47.165637+00:00",
     "min_price": 699990,
     "last_price": 699990,
     "history": [
@@ -1425,13 +1433,17 @@
       {
         "date": "2026-12-25T11:25:23.612357+00:00",
         "price": 699990
+      },
+      {
+        "date": "2026-12-25T18:34:47.165637+00:00",
+        "price": 699990
       }
     ]
   },
   "https://catalogo.movistar.cl/tienda/apple-iphone-16-plus-128-gb-rosado-mas-lamina-seminuevo": {
     "name": "Apple iPhone 16 Plus 128 GB Rosado + Lámina (Seminuevo)",
     "first_seen": "2026-12-23T18:52:56.473824+00:00",
-    "last_seen": "2026-12-25T11:25:23.612357+00:00",
+    "last_seen": "2026-12-25T18:34:47.165637+00:00",
     "min_price": 699990,
     "last_price": 699990,
     "history": [
@@ -1461,6 +1473,10 @@
       },
       {
         "date": "2026-12-25T11:25:23.612357+00:00",
+        "price": 699990
+      },
+      {
+        "date": "2026-12-25T18:34:47.165637+00:00",
         "price": 699990
       }
     ]
